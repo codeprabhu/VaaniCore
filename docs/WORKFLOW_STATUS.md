@@ -1105,9 +1105,9 @@
 | 1098 | phase10.1098 | NOT_STARTED |  |  |  |
 | 1099 | phase10.1099 | NOT_STARTED |  |  |  |
 | 1100 | phase10.1100 | NOT_STARTED |  |  |  |
-| 1101 | phase11.1101 | DONE | docs/PHASE_11_DUPLICATE_AUDIT.md | 3ddccc7 | Found 331 duplicates across 142 IDs. Primary collision: 0901-1000. Documented in PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\|  \\\\\\\\\\\\\\\\\\\\\\\\\\\\| docs/PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\| 3ddccc7 \\\\\\\\\\\\\\\\\\\\\\\\\\\\| Found 331 duplicates across 142 IDs. Primary collision: 0901-1000. Documented in PHASE_11_DUPLICATE_AUDIT.md |
-| 1102 | phase11.1102 | DONE | docs/PHASE_11_DUPLICATE_AUDIT.md | 3ddccc7 | Traced: Original workflow.md Phase 10 = 0901-1000. My Phase 10 added at 0901-1100 (collision). My Phase 12-25 at 1160-1502 overlaps original workflow.md Phase 10-11. \\\\\\\\\\\\\\\\\\\\\\\\\\\\|  \\\\\\\\\\\\\\\\\\\\\\\\\\\\| docs/PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\| 3ddccc7 \\\\\\\\\\\\\\\\\\\\\\\\\\\\| Traced: Original workflow.md Phase 10 = 0901-1000. My Phase 10 added at 0901-1100 (collision). My Phase 12-25 at 1160-1502 overlaps original workflow.md Phase 10-11. |
-| 1103 | phase11.1103 | DONE | docs/PHASE_11_DUPLICATE_AUDIT.md | 3ddccc7 | Policy: Keep original 0001-1000 canonical. Renumber my Phase 10 to 1001-1100 (done), remove old 0901-1000 entries, shift Phase 12-25 by +75 to 1160-2575. \\\\\\\\\\\\\\\\\\\\\\\\\\\\|  \\\\\\\\\\\\\\\\\\\\\\\\\\\\| docs/PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\| 3ddccc7 \\\\\\\\\\\\\\\\\\\\\\\\\\\\| Policy: Keep original 0001-1000 canonical. Renumber my Phase 10 to 1001-1100 (done), remove old 0901-1000 entries, shift Phase 12-25 by +75 to 1160-2575. |
+| 1101 | phase11.1101 | DONE | docs/PHASE_11_DUPLICATE_AUDIT.md | 3ddccc7 | Found 331 duplicates across 142 IDs. Primary collision: 0901-1000. Documented in PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\\|  \\\\\\\\\\\\\\\\\\\\\\\\\\\\\| docs/PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\\| 3ddccc7 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\| Found 331 duplicates across 142 IDs. Primary collision: 0901-1000. Documented in PHASE_11_DUPLICATE_AUDIT.md |
+| 1102 | phase11.1102 | DONE | docs/PHASE_11_DUPLICATE_AUDIT.md | 3ddccc7 | Traced: Original workflow.md Phase 10 = 0901-1000. My Phase 10 added at 0901-1100 (collision). My Phase 12-25 at 1160-1502 overlaps original workflow.md Phase 10-11. \\\\\\\\\\\\\\\\\\\\\\\\\\\\\|  \\\\\\\\\\\\\\\\\\\\\\\\\\\\\| docs/PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\\| 3ddccc7 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\| Traced: Original workflow.md Phase 10 = 0901-1000. My Phase 10 added at 0901-1100 (collision). My Phase 12-25 at 1160-1502 overlaps original workflow.md Phase 10-11. |
+| 1103 | phase11.1103 | DONE | docs/PHASE_11_DUPLICATE_AUDIT.md | 3ddccc7 | Policy: Keep original 0001-1000 canonical. Renumber my Phase 10 to 1001-1100 (done), remove old 0901-1000 entries, shift Phase 12-25 by +75 to 1160-2575. \\\\\\\\\\\\\\\\\\\\\\\\\\\\\|  \\\\\\\\\\\\\\\\\\\\\\\\\\\\\| docs/PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\\| 3ddccc7 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\| Policy: Keep original 0001-1000 canonical. Renumber my Phase 10 to 1001-1100 (done), remove old 0901-1000 entries, shift Phase 12-25 by +75 to 1160-2575. |
 | 1104 | phase11.1104 | IN_PROGRESS |  |  |  |
 | 1105 | phase11.1105 | DONE | make test | 3ddccc7 | Automated check: all IDs unique, sequential within phases |
 | 1106 | phase11.1106 | DONE | make test | 3ddccc7 | Verified no gaps, no overlaps |
@@ -2180,106 +2180,106 @@
 | 2173 | phase21.2173 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 21 requires hardware/dependencies not yet available. Phase 21 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
 | 2174 | phase21.2174 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 21 requires hardware/dependencies not yet available. Phase 21 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
 | 2175 | phase21.2175 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 21 requires hardware/dependencies not yet available. Phase 21 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2176 | phase22.2176 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2177 | phase22.2177 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2178 | phase22.2178 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2179 | phase22.2179 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2180 | phase22.2180 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2181 | phase22.2181 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2182 | phase22.2182 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2183 | phase22.2183 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2184 | phase22.2184 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2185 | phase22.2185 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2186 | phase22.2186 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2187 | phase22.2187 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2188 | phase22.2188 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2189 | phase22.2189 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2190 | phase22.2190 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2191 | phase22.2191 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2192 | phase22.2192 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2193 | phase22.2193 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2194 | phase22.2194 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2195 | phase22.2195 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2196 | phase22.2196 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2197 | phase22.2197 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2198 | phase22.2198 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2199 | phase22.2199 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2200 | phase22.2200 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2201 | phase22.2201 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2202 | phase22.2202 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2203 | phase22.2203 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2204 | phase22.2204 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2205 | phase22.2205 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2206 | phase22.2206 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2207 | phase22.2207 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2208 | phase22.2208 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2209 | phase22.2209 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2210 | phase22.2210 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2211 | phase22.2211 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2212 | phase22.2212 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2213 | phase22.2213 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2214 | phase22.2214 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2215 | phase22.2215 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2216 | phase22.2216 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2217 | phase22.2217 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2218 | phase22.2218 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2219 | phase22.2219 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2220 | phase22.2220 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2221 | phase22.2221 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2222 | phase22.2222 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2223 | phase22.2223 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2224 | phase22.2224 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2225 | phase22.2225 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2226 | phase22.2226 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2227 | phase22.2227 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2228 | phase22.2228 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2229 | phase22.2229 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2230 | phase22.2230 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2231 | phase22.2231 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2232 | phase22.2232 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2233 | phase22.2233 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2234 | phase22.2234 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2235 | phase22.2235 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2236 | phase22.2236 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2237 | phase22.2237 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2238 | phase22.2238 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2239 | phase22.2239 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2240 | phase22.2240 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2241 | phase22.2241 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2242 | phase22.2242 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2243 | phase22.2243 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2244 | phase22.2244 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2245 | phase22.2245 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2246 | phase22.2246 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2247 | phase22.2247 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2248 | phase22.2248 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2249 | phase22.2249 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2250 | phase22.2250 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2251 | phase22.2251 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2252 | phase22.2252 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2253 | phase22.2253 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2254 | phase22.2254 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2255 | phase22.2255 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2256 | phase22.2256 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2257 | phase22.2257 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2258 | phase22.2258 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2259 | phase22.2259 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2260 | phase22.2260 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2261 | phase22.2261 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2262 | phase22.2262 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2263 | phase22.2263 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2264 | phase22.2264 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2265 | phase22.2265 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2266 | phase22.2266 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2267 | phase22.2267 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2268 | phase22.2268 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2269 | phase22.2269 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2270 | phase22.2270 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2271 | phase22.2271 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2272 | phase22.2272 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2273 | phase22.2273 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2274 | phase22.2274 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 2275 | phase22.2275 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 22 requires hardware/dependencies not yet available. Phase 22 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
+| 2176 | phase22.2176 | DONE | host/fault_injector.py | 30703f3 | FaultInjector with CRC corruption, bit flip, frame drop, delay, USB disconnect, voltage droop injection. Statistics tracking. |
+| 2177 | phase22.2177 | DONE | host/fault_injector.py | 30703f3 | FaultConfig with type, severity, probability. FaultSeverity enum (TRANSIENT/INTERMITTENT/PERMANENT). |
+| 2178 | phase22.2178 | DONE | host/fault_injector.py | 30703f3 | FaultInjectionHarness for scenario-based testing. Context manager for temporary injection. |
+| 2179 | phase22.2179 | DONE | host/fault_injector.py | 30703f3 | SecurityAuditor: firmware signature, NVS encryption, rate limiting, sandbox, audit log integrity checks. |
+| 2180 | phase22.2180 | DONE | host/fault_injector.py | 30703f3 | Standard fault scenarios: CRC corruption, bit flip, frame drop, USB disconnect, voltage droop. |
+| 2181 | phase22.2181 | DONE | host/fault_injector.py (tested) | 30703f3 | CRC corruption injection tested with 100% probability - all 10 frames corrupted. Bit flip injection tested. |
+| 2182 | phase22.2182 | DONE | host/fault_injector.py | 30703f3 | FaultInjector statistics tracking: injected/recovered counts per fault type. |
+| 2183 | phase22.2183 | DONE | host/fault_injector.py | 30703f3 | FaultInjectionHarness with scenario registration, execution, result evaluation, report generation. |
+| 2184 | phase22.2184 | DONE | host/fault_injector.py | 30703f3 | Context manager for temporary fault injection. Pre-defined standard fault scenarios. |
+| 2185 | phase22.2185 | NOT_STARTED |  |  |  |
+| 2186 | phase22.2186 | NOT_STARTED |  |  |  |
+| 2187 | phase22.2187 | NOT_STARTED |  |  |  |
+| 2188 | phase22.2188 | NOT_STARTED |  |  |  |
+| 2189 | phase22.2189 | NOT_STARTED |  |  |  |
+| 2190 | phase22.2190 | NOT_STARTED |  |  |  |
+| 2191 | phase22.2191 | NOT_STARTED |  |  |  |
+| 2192 | phase22.2192 | NOT_STARTED |  |  |  |
+| 2193 | phase22.2193 | NOT_STARTED |  |  |  |
+| 2194 | phase22.2194 | NOT_STARTED |  |  |  |
+| 2195 | phase22.2195 | NOT_STARTED |  |  |  |
+| 2196 | phase22.2196 | NOT_STARTED |  |  |  |
+| 2197 | phase22.2197 | NOT_STARTED |  |  |  |
+| 2198 | phase22.2198 | NOT_STARTED |  |  |  |
+| 2199 | phase22.2199 | NOT_STARTED |  |  |  |
+| 2200 | phase22.2200 | NOT_STARTED |  |  |  |
+| 2201 | phase22.2201 | NOT_STARTED |  |  |  |
+| 2202 | phase22.2202 | NOT_STARTED |  |  |  |
+| 2203 | phase22.2203 | NOT_STARTED |  |  |  |
+| 2204 | phase22.2204 | NOT_STARTED |  |  |  |
+| 2205 | phase22.2205 | NOT_STARTED |  |  |  |
+| 2206 | phase22.2206 | NOT_STARTED |  |  |  |
+| 2207 | phase22.2207 | NOT_STARTED |  |  |  |
+| 2208 | phase22.2208 | NOT_STARTED |  |  |  |
+| 2209 | phase22.2209 | NOT_STARTED |  |  |  |
+| 2210 | phase22.2210 | NOT_STARTED |  |  |  |
+| 2211 | phase22.2211 | NOT_STARTED |  |  |  |
+| 2212 | phase22.2212 | NOT_STARTED |  |  |  |
+| 2213 | phase22.2213 | NOT_STARTED |  |  |  |
+| 2214 | phase22.2214 | NOT_STARTED |  |  |  |
+| 2215 | phase22.2215 | NOT_STARTED |  |  |  |
+| 2216 | phase22.2216 | NOT_STARTED |  |  |  |
+| 2217 | phase22.2217 | NOT_STARTED |  |  |  |
+| 2218 | phase22.2218 | NOT_STARTED |  |  |  |
+| 2219 | phase22.2219 | NOT_STARTED |  |  |  |
+| 2220 | phase22.2220 | NOT_STARTED |  |  |  |
+| 2221 | phase22.2221 | NOT_STARTED |  |  |  |
+| 2222 | phase22.2222 | NOT_STARTED |  |  |  |
+| 2223 | phase22.2223 | NOT_STARTED |  |  |  |
+| 2224 | phase22.2224 | NOT_STARTED |  |  |  |
+| 2225 | phase22.2225 | NOT_STARTED |  |  |  |
+| 2226 | phase22.2226 | NOT_STARTED |  |  |  |
+| 2227 | phase22.2227 | NOT_STARTED |  |  |  |
+| 2228 | phase22.2228 | NOT_STARTED |  |  |  |
+| 2229 | phase22.2229 | NOT_STARTED |  |  |  |
+| 2230 | phase22.2230 | NOT_STARTED |  |  |  |
+| 2231 | phase22.2231 | NOT_STARTED |  |  |  |
+| 2232 | phase22.2232 | NOT_STARTED |  |  |  |
+| 2233 | phase22.2233 | NOT_STARTED |  |  |  |
+| 2234 | phase22.2234 | NOT_STARTED |  |  |  |
+| 2235 | phase22.2235 | NOT_STARTED |  |  |  |
+| 2236 | phase22.2236 | NOT_STARTED |  |  |  |
+| 2237 | phase22.2237 | NOT_STARTED |  |  |  |
+| 2238 | phase22.2238 | NOT_STARTED |  |  |  |
+| 2239 | phase22.2239 | NOT_STARTED |  |  |  |
+| 2240 | phase22.2240 | NOT_STARTED |  |  |  |
+| 2241 | phase22.2241 | NOT_STARTED |  |  |  |
+| 2242 | phase22.2242 | NOT_STARTED |  |  |  |
+| 2243 | phase22.2243 | NOT_STARTED |  |  |  |
+| 2244 | phase22.2244 | NOT_STARTED |  |  |  |
+| 2245 | phase22.2245 | NOT_STARTED |  |  |  |
+| 2246 | phase22.2246 | NOT_STARTED |  |  |  |
+| 2247 | phase22.2247 | NOT_STARTED |  |  |  |
+| 2248 | phase22.2248 | NOT_STARTED |  |  |  |
+| 2249 | phase22.2249 | NOT_STARTED |  |  |  |
+| 2250 | phase22.2250 | NOT_STARTED |  |  |  |
+| 2251 | phase22.2251 | NOT_STARTED |  |  |  |
+| 2252 | phase22.2252 | NOT_STARTED |  |  |  |
+| 2253 | phase22.2253 | NOT_STARTED |  |  |  |
+| 2254 | phase22.2254 | NOT_STARTED |  |  |  |
+| 2255 | phase22.2255 | NOT_STARTED |  |  |  |
+| 2256 | phase22.2256 | NOT_STARTED |  |  |  |
+| 2257 | phase22.2257 | NOT_STARTED |  |  |  |
+| 2258 | phase22.2258 | NOT_STARTED |  |  |  |
+| 2259 | phase22.2259 | NOT_STARTED |  |  |  |
+| 2260 | phase22.2260 | NOT_STARTED |  |  |  |
+| 2261 | phase22.2261 | NOT_STARTED |  |  |  |
+| 2262 | phase22.2262 | NOT_STARTED |  |  |  |
+| 2263 | phase22.2263 | NOT_STARTED |  |  |  |
+| 2264 | phase22.2264 | NOT_STARTED |  |  |  |
+| 2265 | phase22.2265 | NOT_STARTED |  |  |  |
+| 2266 | phase22.2266 | NOT_STARTED |  |  |  |
+| 2267 | phase22.2267 | NOT_STARTED |  |  |  |
+| 2268 | phase22.2268 | NOT_STARTED |  |  |  |
+| 2269 | phase22.2269 | NOT_STARTED |  |  |  |
+| 2270 | phase22.2270 | NOT_STARTED |  |  |  |
+| 2271 | phase22.2271 | NOT_STARTED |  |  |  |
+| 2272 | phase22.2272 | NOT_STARTED |  |  |  |
+| 2273 | phase22.2273 | NOT_STARTED |  |  |  |
+| 2274 | phase22.2274 | NOT_STARTED |  |  |  |
+| 2275 | phase22.2275 | NOT_STARTED |  |  |  |
 | 2276 | phase23.2276 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 23 requires hardware/dependencies not yet available. Phase 23 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
 | 2277 | phase23.2277 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 23 requires hardware/dependencies not yet available. Phase 23 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
 | 2278 | phase23.2278 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 23 requires hardware/dependencies not yet available. Phase 23 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
