@@ -1,7 +1,7 @@
 {
   "provenance": {
-    "generated_at_utc": "2026-10-24T10:41:59.891325+00:00",
-    "git_commit": "c9dcd5d570ab2aa75067c2d92defd36c889e9f57",
+    "generated_at_utc": "2026-11-19T13:16:20.556588+00:00",
+    "git_commit": "3e4eb5285e1d2115799128dbe9c759cef3f9100f",
     "config": {
       "thickness_mm": 2.0,
       "cantilever_mm": 12.0,

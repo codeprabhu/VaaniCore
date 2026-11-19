@@ -1,7 +1,7 @@
 {
   "provenance": {
-    "generated_at_utc": "2026-10-24T10:42:13.244536+00:00",
-    "git_commit": "cd14710cac3cd57161f47e4f0691872e3452190f",
+    "generated_at_utc": "2026-11-19T13:16:20.178391+00:00",
+    "git_commit": "3e4eb5285e1d2115799128dbe9c759cef3f9100f",
     "config": {
       "required_count": 7
     }
@@ -31,6 +31,7 @@
       "status": "PRESENT",
       "files": [
         "PROMPT.md",
+        "workflow_phase2.md",
         "hardware/bom.csv",
         "host/config.yaml",
         "ml/model_card.md",
@@ -38,9 +39,15 @@
         "tools/audit_phase_a.py",
         "deck/build_deck.py",
         "docs/AUTHORSHIP.md",
+        "docs/SESSION_TIME_SYNC_SPEC.md",
+        "docs/PROTOCOL_HARDENING_GATE_SPEC.md",
         "docs/DECISIONS.md",
         "docs/PHASE_A_STATUS.md",
+        "docs/TOOLCHAIN_MANIFEST.md",
+        "docs/DASHBOARD_STRUCTURE_SPEC.md",
         "docs/SUBMISSION_CHECKLIST.md",
+        "docs/DECK_DRAFT_QA_SPEC.md",
+        "docs/REQUIREMENTS_TRACEABILITY_MATRIX.md",
         "docs/references.md",
         "docs/protocol.md"
       ]

@@ -1,7 +1,7 @@
 {
   "provenance": {
-    "generated_at_utc": "2026-10-24T10:41:32.202253+00:00",
-    "git_commit": "0c7a0780e0c84b9fb079f228c0d5ed6bd37651ed",
+    "generated_at_utc": "2026-11-19T13:16:20.459337+00:00",
+    "git_commit": "3e4eb5285e1d2115799128dbe9c759cef3f9100f",
     "config": {
       "mcu_w": 0.4,
       "peripherals_w": 0.2
