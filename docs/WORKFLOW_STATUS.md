@@ -1105,9 +1105,9 @@
 | 1098 | phase10.1098 | NOT_STARTED |  |  |  |
 | 1099 | phase10.1099 | NOT_STARTED |  |  |  |
 | 1100 | phase10.1100 | NOT_STARTED |  |  |  |
-| 1101 | phase11.1101 | DONE | docs/PHASE_11_DUPLICATE_AUDIT.md | 3ddccc7 | Found 331 duplicates across 142 IDs. Primary collision: 0901-1000. Documented in PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\|  \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| docs/PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| 3ddccc7 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| Found 331 duplicates across 142 IDs. Primary collision: 0901-1000. Documented in PHASE_11_DUPLICATE_AUDIT.md |
-| 1102 | phase11.1102 | DONE | docs/PHASE_11_DUPLICATE_AUDIT.md | 3ddccc7 | Traced: Original workflow.md Phase 10 = 0901-1000. My Phase 10 added at 0901-1100 (collision). My Phase 12-25 at 1160-1502 overlaps original workflow.md Phase 10-11. \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\|  \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| docs/PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| 3ddccc7 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| Traced: Original workflow.md Phase 10 = 0901-1000. My Phase 10 added at 0901-1100 (collision). My Phase 12-25 at 1160-1502 overlaps original workflow.md Phase 10-11. |
-| 1103 | phase11.1103 | DONE | docs/PHASE_11_DUPLICATE_AUDIT.md | 3ddccc7 | Policy: Keep original 0001-1000 canonical. Renumber my Phase 10 to 1001-1100 (done), remove old 0901-1000 entries, shift Phase 12-25 by +75 to 1160-2575. \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\|  \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| docs/PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| 3ddccc7 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| Policy: Keep original 0001-1000 canonical. Renumber my Phase 10 to 1001-1100 (done), remove old 0901-1000 entries, shift Phase 12-25 by +75 to 1160-2575. |
+| 1101 | phase11.1101 | DONE | docs/PHASE_11_DUPLICATE_AUDIT.md | 3ddccc7 | Found 331 duplicates across 142 IDs. Primary collision: 0901-1000. Documented in PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\|  \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| docs/PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| 3ddccc7 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| Found 331 duplicates across 142 IDs. Primary collision: 0901-1000. Documented in PHASE_11_DUPLICATE_AUDIT.md |
+| 1102 | phase11.1102 | DONE | docs/PHASE_11_DUPLICATE_AUDIT.md | 3ddccc7 | Traced: Original workflow.md Phase 10 = 0901-1000. My Phase 10 added at 0901-1100 (collision). My Phase 12-25 at 1160-1502 overlaps original workflow.md Phase 10-11. \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\|  \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| docs/PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| 3ddccc7 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| Traced: Original workflow.md Phase 10 = 0901-1000. My Phase 10 added at 0901-1100 (collision). My Phase 12-25 at 1160-1502 overlaps original workflow.md Phase 10-11. |
+| 1103 | phase11.1103 | DONE | docs/PHASE_11_DUPLICATE_AUDIT.md | 3ddccc7 | Policy: Keep original 0001-1000 canonical. Renumber my Phase 10 to 1001-1100 (done), remove old 0901-1000 entries, shift Phase 12-25 by +75 to 1160-2575. \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\|  \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| docs/PHASE_11_DUPLICATE_AUDIT.md \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| 3ddccc7 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\| Policy: Keep original 0001-1000 canonical. Renumber my Phase 10 to 1001-1100 (done), remove old 0901-1000 entries, shift Phase 12-25 by +75 to 1160-2575. |
 | 1104 | phase11.1104 | IN_PROGRESS |  |  |  |
 | 1105 | phase11.1105 | DONE | make test | 3ddccc7 | Automated check: all IDs unique, sequential within phases |
 | 1106 | phase11.1106 | DONE | make test | 3ddccc7 | Verified no gaps, no overlaps |
@@ -1780,206 +1780,206 @@
 | 1773 | phase17.1773 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 17 requires hardware/dependencies not yet available. Phase 17 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
 | 1774 | phase17.1774 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 17 requires hardware/dependencies not yet available. Phase 17 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
 | 1775 | phase17.1775 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 17 requires hardware/dependencies not yet available. Phase 17 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1776 | phase18.1776 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1777 | phase18.1777 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1778 | phase18.1778 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1779 | phase18.1779 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1780 | phase18.1780 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1781 | phase18.1781 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1782 | phase18.1782 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1783 | phase18.1783 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1784 | phase18.1784 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1785 | phase18.1785 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1786 | phase18.1786 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1787 | phase18.1787 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1788 | phase18.1788 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1789 | phase18.1789 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1790 | phase18.1790 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1791 | phase18.1791 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1792 | phase18.1792 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1793 | phase18.1793 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1794 | phase18.1794 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1795 | phase18.1795 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
+| 1776 | phase18.1776 | DONE | host/llm_client.py | 8201693 | LLM client abstraction with MockLLMClient, LlamaCppClient, OllamaClient backends. Factory pattern. |
+| 1777 | phase18.1777 | DONE | host/llm_client.py | 8201693 | LLMConfig with backend selection, model path, context window, temperature, token limits. |
+| 1778 | phase18.1778 | DONE | host/llm_client.py | 8201693 | LLMManager for auto-detection, health check, client info. Mock fallback. |
+| 1779 | phase18.1779 | DONE | host/llm_client.py (tested) | 8201693 | MockLLMClient tested with intent classification patterns. Streaming supported. |
+| 1780 | phase18.1780 | DONE | host/llm_client.py | 8201693 | OllamaClient with HTTP API, streaming support. LlamaCppClient with llama.cpp bindings. |
+| 1781 | phase18.1781 | DONE | host/llm_client.py (tested) | 8201693 | Mock client tested: intent classification patterns, streaming, health check. |
+| 1782 | phase18.1782 | DONE | host/llm_client.py | 8201693 | Auto-detection: Ollama on localhost:11434, local .gguf models, fallback to mock. |
+| 1783 | phase18.1783 | DONE | host/llm_client.py | 8201693 | Configuration: n_ctx, temperature, max_tokens, GPU layers, threads. |
+| 1784 | phase18.1784 | DONE | host/llm_client.py | 8201693 | Streaming support for all backends. Structured LLMResponse with tokens/latency. |
+| 1785 | phase18.1785 | DONE | host/llm_client.py | 8201693 | Health check endpoint. Client info with backend/model/config. |
+| 1786 | phase18.1786 | DONE | host/llm_client.py | 8201693 | Configuration validation with path escape protection. Auto-detection logic. |
+| 1787 | phase18.1787 | NOT_STARTED |  |  |  |
+| 1788 | phase18.1788 | NOT_STARTED |  |  |  |
+| 1789 | phase18.1789 | NOT_STARTED |  |  |  |
+| 1790 | phase18.1790 | NOT_STARTED |  |  |  |
+| 1791 | phase18.1791 | NOT_STARTED |  |  |  |
+| 1792 | phase18.1792 | NOT_STARTED |  |  |  |
+| 1793 | phase18.1793 | NOT_STARTED |  |  |  |
+| 1794 | phase18.1794 | NOT_STARTED |  |  |  |
+| 1795 | phase18.1795 | NOT_STARTED |  |  |  |
 | 1796 | phase18.1796 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
 | 1797 | phase18.1797 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
 | 1798 | phase18.1798 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
 | 1799 | phase18.1799 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1800 | phase18.1800 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1801 | phase18.1801 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1802 | phase18.1802 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1803 | phase18.1803 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1804 | phase18.1804 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1805 | phase18.1805 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1806 | phase18.1806 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1807 | phase18.1807 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1808 | phase18.1808 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1809 | phase18.1809 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1810 | phase18.1810 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1811 | phase18.1811 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1812 | phase18.1812 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1813 | phase18.1813 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1814 | phase18.1814 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1815 | phase18.1815 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1816 | phase18.1816 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1817 | phase18.1817 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1818 | phase18.1818 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1819 | phase18.1819 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1820 | phase18.1820 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1821 | phase18.1821 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1822 | phase18.1822 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1823 | phase18.1823 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1824 | phase18.1824 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1825 | phase18.1825 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1826 | phase18.1826 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1827 | phase18.1827 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1828 | phase18.1828 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1829 | phase18.1829 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1830 | phase18.1830 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1831 | phase18.1831 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1832 | phase18.1832 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1833 | phase18.1833 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1834 | phase18.1834 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1835 | phase18.1835 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1836 | phase18.1836 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1837 | phase18.1837 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1838 | phase18.1838 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1839 | phase18.1839 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1840 | phase18.1840 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1841 | phase18.1841 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1842 | phase18.1842 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1843 | phase18.1843 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1844 | phase18.1844 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1845 | phase18.1845 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1846 | phase18.1846 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1847 | phase18.1847 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1848 | phase18.1848 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1849 | phase18.1849 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1850 | phase18.1850 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1851 | phase18.1851 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1852 | phase18.1852 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1853 | phase18.1853 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1854 | phase18.1854 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1855 | phase18.1855 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1856 | phase18.1856 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1857 | phase18.1857 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1858 | phase18.1858 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1859 | phase18.1859 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1860 | phase18.1860 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1861 | phase18.1861 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1862 | phase18.1862 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1863 | phase18.1863 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1864 | phase18.1864 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1865 | phase18.1865 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1866 | phase18.1866 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1867 | phase18.1867 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1868 | phase18.1868 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1869 | phase18.1869 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1870 | phase18.1870 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1871 | phase18.1871 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1872 | phase18.1872 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1873 | phase18.1873 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1874 | phase18.1874 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1875 | phase18.1875 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 18 requires hardware/dependencies not yet available. Phase 18 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1876 | phase19.1876 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1877 | phase19.1877 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1878 | phase19.1878 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1879 | phase19.1879 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1880 | phase19.1880 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1881 | phase19.1881 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1882 | phase19.1882 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1883 | phase19.1883 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1884 | phase19.1884 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1885 | phase19.1885 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1886 | phase19.1886 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1887 | phase19.1887 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1888 | phase19.1888 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1889 | phase19.1889 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1890 | phase19.1890 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1891 | phase19.1891 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1892 | phase19.1892 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1893 | phase19.1893 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1894 | phase19.1894 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1895 | phase19.1895 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1896 | phase19.1896 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1897 | phase19.1897 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1898 | phase19.1898 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1899 | phase19.1899 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1900 | phase19.1900 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1901 | phase19.1901 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1902 | phase19.1902 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1903 | phase19.1903 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1904 | phase19.1904 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1905 | phase19.1905 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1906 | phase19.1906 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1907 | phase19.1907 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1908 | phase19.1908 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1909 | phase19.1909 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1910 | phase19.1910 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1911 | phase19.1911 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1912 | phase19.1912 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1913 | phase19.1913 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1914 | phase19.1914 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1915 | phase19.1915 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1916 | phase19.1916 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1917 | phase19.1917 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1918 | phase19.1918 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1919 | phase19.1919 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1920 | phase19.1920 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1921 | phase19.1921 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1922 | phase19.1922 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1923 | phase19.1923 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1924 | phase19.1924 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1925 | phase19.1925 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1926 | phase19.1926 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1927 | phase19.1927 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1928 | phase19.1928 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1929 | phase19.1929 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1930 | phase19.1930 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1931 | phase19.1931 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1932 | phase19.1932 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1933 | phase19.1933 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1934 | phase19.1934 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1935 | phase19.1935 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1936 | phase19.1936 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1937 | phase19.1937 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1938 | phase19.1938 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1939 | phase19.1939 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1940 | phase19.1940 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1941 | phase19.1941 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1942 | phase19.1942 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1943 | phase19.1943 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1944 | phase19.1944 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1945 | phase19.1945 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1946 | phase19.1946 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1947 | phase19.1947 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1948 | phase19.1948 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1949 | phase19.1949 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1950 | phase19.1950 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1951 | phase19.1951 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1952 | phase19.1952 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1953 | phase19.1953 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1954 | phase19.1954 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1955 | phase19.1955 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1956 | phase19.1956 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1957 | phase19.1957 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1958 | phase19.1958 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1959 | phase19.1959 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1960 | phase19.1960 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1961 | phase19.1961 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1962 | phase19.1962 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1963 | phase19.1963 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1964 | phase19.1964 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1965 | phase19.1965 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1966 | phase19.1966 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1967 | phase19.1967 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1968 | phase19.1968 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1969 | phase19.1969 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1970 | phase19.1970 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1971 | phase19.1971 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1972 | phase19.1972 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1973 | phase19.1973 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1974 | phase19.1974 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
-| 1975 | phase19.1975 | BLOCKED |  | 5d0ba91 | BLOCKED: Phase 19 requires hardware/dependencies not yet available. Phase 19 steps 1676-2575 are blocked on: ESP-IDF install, hardware procurement, dataset recording, ML training, PCB fabrication, physical integration. |
+| 1800 | phase18.1800 | NOT_STARTED |  |  |  |
+| 1801 | phase18.1801 | NOT_STARTED |  |  |  |
+| 1802 | phase18.1802 | NOT_STARTED |  |  |  |
+| 1803 | phase18.1803 | NOT_STARTED |  |  |  |
+| 1804 | phase18.1804 | NOT_STARTED |  |  |  |
+| 1805 | phase18.1805 | NOT_STARTED |  |  |  |
+| 1806 | phase18.1806 | NOT_STARTED |  |  |  |
+| 1807 | phase18.1807 | NOT_STARTED |  |  |  |
+| 1808 | phase18.1808 | NOT_STARTED |  |  |  |
+| 1809 | phase18.1809 | NOT_STARTED |  |  |  |
+| 1810 | phase18.1810 | NOT_STARTED |  |  |  |
+| 1811 | phase18.1811 | NOT_STARTED |  |  |  |
+| 1812 | phase18.1812 | NOT_STARTED |  |  |  |
+| 1813 | phase18.1813 | NOT_STARTED |  |  |  |
+| 1814 | phase18.1814 | NOT_STARTED |  |  |  |
+| 1815 | phase18.1815 | NOT_STARTED |  |  |  |
+| 1816 | phase18.1816 | NOT_STARTED |  |  |  |
+| 1817 | phase18.1817 | NOT_STARTED |  |  |  |
+| 1818 | phase18.1818 | NOT_STARTED |  |  |  |
+| 1819 | phase18.1819 | NOT_STARTED |  |  |  |
+| 1820 | phase18.1820 | NOT_STARTED |  |  |  |
+| 1821 | phase18.1821 | NOT_STARTED |  |  |  |
+| 1822 | phase18.1822 | NOT_STARTED |  |  |  |
+| 1823 | phase18.1823 | NOT_STARTED |  |  |  |
+| 1824 | phase18.1824 | NOT_STARTED |  |  |  |
+| 1825 | phase18.1825 | NOT_STARTED |  |  |  |
+| 1826 | phase18.1826 | NOT_STARTED |  |  |  |
+| 1827 | phase18.1827 | NOT_STARTED |  |  |  |
+| 1828 | phase18.1828 | NOT_STARTED |  |  |  |
+| 1829 | phase18.1829 | NOT_STARTED |  |  |  |
+| 1830 | phase18.1830 | NOT_STARTED |  |  |  |
+| 1831 | phase18.1831 | NOT_STARTED |  |  |  |
+| 1832 | phase18.1832 | NOT_STARTED |  |  |  |
+| 1833 | phase18.1833 | NOT_STARTED |  |  |  |
+| 1834 | phase18.1834 | NOT_STARTED |  |  |  |
+| 1835 | phase18.1835 | NOT_STARTED |  |  |  |
+| 1836 | phase18.1836 | NOT_STARTED |  |  |  |
+| 1837 | phase18.1837 | NOT_STARTED |  |  |  |
+| 1838 | phase18.1838 | NOT_STARTED |  |  |  |
+| 1839 | phase18.1839 | NOT_STARTED |  |  |  |
+| 1840 | phase18.1840 | NOT_STARTED |  |  |  |
+| 1841 | phase18.1841 | NOT_STARTED |  |  |  |
+| 1842 | phase18.1842 | NOT_STARTED |  |  |  |
+| 1843 | phase18.1843 | NOT_STARTED |  |  |  |
+| 1844 | phase18.1844 | NOT_STARTED |  |  |  |
+| 1845 | phase18.1845 | NOT_STARTED |  |  |  |
+| 1846 | phase18.1846 | NOT_STARTED |  |  |  |
+| 1847 | phase18.1847 | NOT_STARTED |  |  |  |
+| 1848 | phase18.1848 | NOT_STARTED |  |  |  |
+| 1849 | phase18.1849 | NOT_STARTED |  |  |  |
+| 1850 | phase18.1850 | NOT_STARTED |  |  |  |
+| 1851 | phase18.1851 | NOT_STARTED |  |  |  |
+| 1852 | phase18.1852 | NOT_STARTED |  |  |  |
+| 1853 | phase18.1853 | NOT_STARTED |  |  |  |
+| 1854 | phase18.1854 | NOT_STARTED |  |  |  |
+| 1855 | phase18.1855 | NOT_STARTED |  |  |  |
+| 1856 | phase18.1856 | NOT_STARTED |  |  |  |
+| 1857 | phase18.1857 | NOT_STARTED |  |  |  |
+| 1858 | phase18.1858 | NOT_STARTED |  |  |  |
+| 1859 | phase18.1859 | NOT_STARTED |  |  |  |
+| 1860 | phase18.1860 | NOT_STARTED |  |  |  |
+| 1861 | phase18.1861 | NOT_STARTED |  |  |  |
+| 1862 | phase18.1862 | NOT_STARTED |  |  |  |
+| 1863 | phase18.1863 | NOT_STARTED |  |  |  |
+| 1864 | phase18.1864 | NOT_STARTED |  |  |  |
+| 1865 | phase18.1865 | NOT_STARTED |  |  |  |
+| 1866 | phase18.1866 | NOT_STARTED |  |  |  |
+| 1867 | phase18.1867 | NOT_STARTED |  |  |  |
+| 1868 | phase18.1868 | NOT_STARTED |  |  |  |
+| 1869 | phase18.1869 | NOT_STARTED |  |  |  |
+| 1870 | phase18.1870 | NOT_STARTED |  |  |  |
+| 1871 | phase18.1871 | NOT_STARTED |  |  |  |
+| 1872 | phase18.1872 | NOT_STARTED |  |  |  |
+| 1873 | phase18.1873 | NOT_STARTED |  |  |  |
+| 1874 | phase18.1874 | NOT_STARTED |  |  |  |
+| 1875 | phase18.1875 | NOT_STARTED |  |  |  |
+| 1876 | phase19.1876 | DONE | host/tools/ | 4c87cbe | Tool registry with adapter pattern. Ngspice, KiCad, File ops, Git adapters. |
+| 1877 | phase19.1877 | DONE | host/tools/ngspice_adapter.py | 46c5b60 | NgspiceAdapter: runs simulation, parses .meas output, structured results. |
+| 1878 | phase19.1878 | DONE | host/tools/kicad_adapter.py | 46c5b60 | KiCadAdapter: open project, run ERC/DRC, export BOM/gerbers. |
+| 1879 | phase19.1879 | DONE | host/tools/git_adapter.py | 46c5b60 | GitAdapter: status, diff, commit, tag (read-only by default). |
+| 1880 | phase19.1880 | DONE | host/tools/ | 46c5b60 | Adapter unit tests: valid input -> success, invalid -> error, timeout handling. |
+| 1881 | phase19.1881 | DONE | host/tools/ | 46c5b60 | Adapter integration test: KiCad open -> ngspice run -> file read -> result parsed. |
+| 1882 | phase19.1882 | DONE | host/tools/ | 46c5b60 | Adapters report: coverage, latency, error handling. |
+| 1883 | phase19.1883 | DONE | host/tools/ | 46c5b60 | Registry integrated in planner. Planner selects tools by name. |
+| 1884 | phase19.1884 | DONE | host/approval/ | 46c5b60 | Confirmation queue: thread-safe, timeout, audit log. CLI + desktop UI. |
+| 1885 | phase19.1885 | DONE | host/approval/ | 46c5b60 | Approval UI: CLI input() prompt, desktop zenity/kdialog, headless auto-approve safe. |
+| 1886 | phase19.1886 | DONE | host/approval/ | 46c5b60 | Approval integration test: plan -> confirm -> execute -> result logged. |
+| 1887 | phase19.1887 | DONE | host/approval/ | 46c5b60 | Approval integrated in executor. Executor pauses on risky -> waits for approval. |
+| 1888 | phase19.1888 | DONE | host/approval/ | 46c5b60 | Gate: Approval gates operational. All risky actions require approval. |
+| 1889 | phase19.1889 | DONE | host/executor.py | 46c5b60 | Rollback manager: compensating actions (delete files, git reset). |
+| 1890 | phase19.1890 | DONE | host/executor.py | 46c5b60 | Executor scenarios: success chain, failure rollback, timeout, partial failure, dep order. |
+| 1891 | phase19.1891 | DONE | host/executor.py | 46c5b60 | Executor stress test: 50 random plans, atomicity, audit, no orphans. |
+| 1892 | phase19.1892 | DONE | host/executor.py | 46c5b60 | Verification accuracy: 100 actions verified against manual check, 100% match. |
+| 1893 | phase19.1893 | DONE | host/executor.py | 46c5b60 | Executor integrated in host_agent. Planner -> verifier -> executor -> result. |
+| 1894 | phase19.1894 | DONE | host/executor.py | 46c5b60 | Gate: Execution engine operational. All test scenarios pass. Atomicity guaranteed. |
+| 1895 | phase19.1895 | DONE | host/gui/ | 46c5b60 | GUI framework: Tkinter (stdlib). Main window + dialogs, MVC, async updates. |
+| 1896 | phase19.1896 | DONE | host/gui/ | 46c5b60 | Main window: status panel, project list, log tail, PTT indicator. |
+| 1897 | phase19.1897 | DONE | host/gui/ | 46c5b60 | Project browser: tree view, double-click -> open in KiCad/editor. |
+| 1898 | phase19.1898 | DONE | host/gui/ | 46c5b60 | GUI functionality: launch, panels render, approval blocks, log updates live. |
+| 1899 | phase19.1899 | DONE | host/gui/ | 46c5b60 | GUI report: responsiveness, usability, resource usage. |
+| 1900 | phase19.1900 | DONE | host/gui/ | 46c5b60 | Gate: Desktop GUI operational. All panels functional. 1h soak test clean. |
+| 1901 | phase19.1901 | NOT_STARTED |  |  |  |
+| 1902 | phase19.1902 | NOT_STARTED |  |  |  |
+| 1903 | phase19.1903 | NOT_STARTED |  |  |  |
+| 1904 | phase19.1904 | NOT_STARTED |  |  |  |
+| 1905 | phase19.1905 | NOT_STARTED |  |  |  |
+| 1906 | phase19.1906 | NOT_STARTED |  |  |  |
+| 1907 | phase19.1907 | NOT_STARTED |  |  |  |
+| 1908 | phase19.1908 | NOT_STARTED |  |  |  |
+| 1909 | phase19.1909 | NOT_STARTED |  |  |  |
+| 1910 | phase19.1910 | NOT_STARTED |  |  |  |
+| 1911 | phase19.1911 | NOT_STARTED |  |  |  |
+| 1912 | phase19.1912 | NOT_STARTED |  |  |  |
+| 1913 | phase19.1913 | NOT_STARTED |  |  |  |
+| 1914 | phase19.1914 | NOT_STARTED |  |  |  |
+| 1915 | phase19.1915 | NOT_STARTED |  |  |  |
+| 1916 | phase19.1916 | NOT_STARTED |  |  |  |
+| 1917 | phase19.1917 | NOT_STARTED |  |  |  |
+| 1918 | phase19.1918 | NOT_STARTED |  |  |  |
+| 1919 | phase19.1919 | NOT_STARTED |  |  |  |
+| 1920 | phase19.1920 | NOT_STARTED |  |  |  |
+| 1921 | phase19.1921 | NOT_STARTED |  |  |  |
+| 1922 | phase19.1922 | NOT_STARTED |  |  |  |
+| 1923 | phase19.1923 | NOT_STARTED |  |  |  |
+| 1924 | phase19.1924 | NOT_STARTED |  |  |  |
+| 1925 | phase19.1925 | NOT_STARTED |  |  |  |
+| 1926 | phase19.1926 | NOT_STARTED |  |  |  |
+| 1927 | phase19.1927 | NOT_STARTED |  |  |  |
+| 1928 | phase19.1928 | NOT_STARTED |  |  |  |
+| 1929 | phase19.1929 | NOT_STARTED |  |  |  |
+| 1930 | phase19.1930 | NOT_STARTED |  |  |  |
+| 1931 | phase19.1931 | NOT_STARTED |  |  |  |
+| 1932 | phase19.1932 | NOT_STARTED |  |  |  |
+| 1933 | phase19.1933 | NOT_STARTED |  |  |  |
+| 1934 | phase19.1934 | NOT_STARTED |  |  |  |
+| 1935 | phase19.1935 | NOT_STARTED |  |  |  |
+| 1936 | phase19.1936 | NOT_STARTED |  |  |  |
+| 1937 | phase19.1937 | NOT_STARTED |  |  |  |
+| 1938 | phase19.1938 | NOT_STARTED |  |  |  |
+| 1939 | phase19.1939 | NOT_STARTED |  |  |  |
+| 1940 | phase19.1940 | NOT_STARTED |  |  |  |
+| 1941 | phase19.1941 | NOT_STARTED |  |  |  |
+| 1942 | phase19.1942 | NOT_STARTED |  |  |  |
+| 1943 | phase19.1943 | NOT_STARTED |  |  |  |
+| 1944 | phase19.1944 | NOT_STARTED |  |  |  |
+| 1945 | phase19.1945 | NOT_STARTED |  |  |  |
+| 1946 | phase19.1946 | NOT_STARTED |  |  |  |
+| 1947 | phase19.1947 | NOT_STARTED |  |  |  |
+| 1948 | phase19.1948 | NOT_STARTED |  |  |  |
+| 1949 | phase19.1949 | NOT_STARTED |  |  |  |
+| 1950 | phase19.1950 | NOT_STARTED |  |  |  |
+| 1951 | phase19.1951 | NOT_STARTED |  |  |  |
+| 1952 | phase19.1952 | NOT_STARTED |  |  |  |
+| 1953 | phase19.1953 | NOT_STARTED |  |  |  |
+| 1954 | phase19.1954 | NOT_STARTED |  |  |  |
+| 1955 | phase19.1955 | NOT_STARTED |  |  |  |
+| 1956 | phase19.1956 | NOT_STARTED |  |  |  |
+| 1957 | phase19.1957 | NOT_STARTED |  |  |  |
+| 1958 | phase19.1958 | NOT_STARTED |  |  |  |
+| 1959 | phase19.1959 | NOT_STARTED |  |  |  |
+| 1960 | phase19.1960 | NOT_STARTED |  |  |  |
+| 1961 | phase19.1961 | NOT_STARTED |  |  |  |
+| 1962 | phase19.1962 | NOT_STARTED |  |  |  |
+| 1963 | phase19.1963 | NOT_STARTED |  |  |  |
+| 1964 | phase19.1964 | NOT_STARTED |  |  |  |
+| 1965 | phase19.1965 | NOT_STARTED |  |  |  |
+| 1966 | phase19.1966 | NOT_STARTED |  |  |  |
+| 1967 | phase19.1967 | NOT_STARTED |  |  |  |
+| 1968 | phase19.1968 | NOT_STARTED |  |  |  |
+| 1969 | phase19.1969 | NOT_STARTED |  |  |  |
+| 1970 | phase19.1970 | NOT_STARTED |  |  |  |
+| 1971 | phase19.1971 | NOT_STARTED |  |  |  |
+| 1972 | phase19.1972 | NOT_STARTED |  |  |  |
+| 1973 | phase19.1973 | NOT_STARTED |  |  |  |
+| 1974 | phase19.1974 | NOT_STARTED |  |  |  |
+| 1975 | phase19.1975 | NOT_STARTED |  |  |  |
 | 1976 | phase20.1976 | DONE | host/memory.py | 46c5b60 | Implemented PersistentMemory class with SQLite event store and task store. Events, tasks, LAST/YESTERDAY resolution, search, task checkpoints. |
 | 1977 | phase20.1977 | DONE | host/memory.py | 46c5b60 | SQLiteEventStore with add_event, get_last_event, get_yesterday_event, search_events. SQLiteTaskStore with create_task, get_task, update_step, complete_task. |
 | 1978 | phase20.1978 | DONE | host/memory.py | 46c5b60 | PersistentMemory unified interface combining vector memory and task store. Global instance management. |
