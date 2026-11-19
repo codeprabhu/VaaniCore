@@ -101,15 +101,22 @@ def load_config(config_path: pathlib.Path) -> dict:
     except yaml.YAMLError as exc:
         raise ConfigurationError(f"Failed to parse config YAML: {exc}") from exc
     
+    # Validate paths first (before required keys, so path escape caught first)
+    if "projects_root" in config:
+        projects_root_raw = config["projects_root"]
+        # Check for path traversal attempts
+        if os.path.isabs(projects_root_raw) or projects_root_raw.startswith(".."):
+            raise ConfigurationError(f"projects_root escapes repository root: {projects_root_raw}")
+        projects_root = ROOT / projects_root_raw
+        try:
+            projects_root.resolve().relative_to(ROOT.resolve())
+        except ValueError:
+            raise ConfigurationError(f"projects_root escapes repository root: {projects_root_raw}")
+    
     # Validate required keys
     for key in REQUIRED_CONFIG_KEYS:
         if key not in config:
             raise ConfigurationError(f"Missing required config key: {key}")
-    
-    # Validate paths
-    projects_root = ROOT / config["projects_root"]
-    if not projects_root.is_relative_to(ROOT):
-        raise ConfigurationError(f"projects_root escapes repository root: {config['projects_root']}")
     
     # Merge with defaults
     config = {**DEFAULT_CONFIG, **config}
